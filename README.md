@@ -24,28 +24,29 @@ Aplikasi ini menggunakan arsitektur **Client-Server** dengan fokus pada keamanan
 3. **Storage:** Menggunakan Supabase Storage untuk penyimpanan aset gambar secara dinamis.
 
 ## 📸 Tampilan Aplikasi
-| Login & Register |
+
+## Login & Register
 ![alt text](assets/screenshots/Login.png)
 ![alt text](assets/screenshots/Regist.png)
 
 
-| Dashboard |
+## Dashboard
 ![alt text](assets/screenshots/Dashboard.png)
 
 
-| Transaksi |
+## Transaksi
 ![alt text](assets/screenshots/Transaksi.png)
 
-| Tambah Transaksi |
+## Tambah Transaksi
 ![alt text](<assets/screenshots/Tambah Transaksi.png>)
 
-| Laporan |
+## Laporan
 ![alt text](assets/screenshots/Laporan.png)
 
-| Kategori |
+## Kategori
 ![alt text](assets/screenshots/Kategori.png)
 
-| Notifikasi |
+## Notifikasi
 ![alt text](assets/screenshots/Notif.png)
 
 ## Video Demo
